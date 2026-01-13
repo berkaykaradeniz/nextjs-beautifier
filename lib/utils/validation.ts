@@ -1,4 +1,4 @@
-import { Language, BeautifyOptions } from '@/types';
+import { Language, BeautifyOptions } from '@/lib/types';
 
 export class ValidationService {
   static validateCode(code: string): { isValid: boolean; error?: string } {

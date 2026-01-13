@@ -1,4 +1,4 @@
-import { Language, KeyboardShortcut } from '@/types';
+import { Language, KeyboardShortcut } from '@/lib/types';
 
 export const SUPPORTED_LANGUAGES: Record<Language, string> = {
   javascript: 'JavaScript',

@@ -1,9 +1,9 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { Settings } from '@/types';
-import { StorageService } from '@/utils';
-import { DEFAULT_SETTINGS } from '@/constants';
+import { Settings } from '@/lib/types';
+import { StorageService } from '@/lib/utils';
+import { DEFAULT_SETTINGS } from '@/lib/constants';
 
 export function useSettings() {
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);

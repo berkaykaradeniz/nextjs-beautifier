@@ -1,5 +1,5 @@
-import { Settings, Tab } from '@/types';
-import { STORAGE_KEYS } from '@/constants';
+import { Settings, Tab } from '@/lib/types';
+import { STORAGE_KEYS } from '@/lib/constants';
 
 export class StorageService {
   static getSettings(): Settings | null {

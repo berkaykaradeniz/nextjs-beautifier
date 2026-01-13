@@ -1,4 +1,4 @@
-import { FileUploadResult } from '@/types';
+import { FileUploadResult } from '@/lib/types';
 import { getLanguageFromExtension, getFileExtension } from './language-detection';
 
 export class FileHandlerService {

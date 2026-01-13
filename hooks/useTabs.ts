@@ -1,9 +1,9 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { Tab, Language } from '@/types';
-import { StorageService } from '@/utils';
-import { DEFAULT_SETTINGS } from '@/constants';
+import { Tab, Language } from '@/lib/types';
+import { StorageService } from '@/lib/utils';
+import { DEFAULT_SETTINGS } from '@/lib/constants';
 
 export function useTabs() {
   const [tabs, setTabs] = useState<Tab[]>([]);

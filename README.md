@@ -17,6 +17,15 @@ npm install
 npm run dev
 ```
 
+Production için:
+```bash
+npm run build
+npm start
+```
+
+### Ekran görüntüsü
+![Uygulama ekran görüntüsü](public/screenshot.png)
+
 ### Kullanım
 - Uygulamayı aç
 - Kodu yapıştır veya dosya yükle
@@ -61,6 +70,15 @@ public/         # Statik dosyalar
 npm install
 npm run dev
 ```
+
+For production:
+```bash
+npm run build
+npm start
+```
+
+### Screenshot
+![App screenshot](public/screenshot.png)
 
 ### Usage
 - Open the app
